@@ -1,0 +1,13 @@
+
+#count {
+      font-size: 30px;
+      margin: 20px;
+    }
+    button {
+      font-size: 10px;
+      margin: 10px;
+      padding: 10px 20px;
+    }
+    .box{
+      background-color: aqua;
+    }
